@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="MEGGIE DESIGNS — Gaming graphics, Minecraft artwork, logos, banners and YouTube thumbnails.">
+<title>MEGGIE DESIGNS — Gaming Graphics Portfolio</title>
+<style>
+:root{--ink:#111;--muted:#686868;--line:#e8e8e8;--paper:#fff;--soft:#f5f5f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:#ffffffeb;backdrop-filter:blur(14px);z-index:10}
+.brand{font-weight:950;letter-spacing:-1px;font-size:19px}.brand span{display:inline-block;background:#111;color:#fff;padding:7px 9px;margin-right:8px}
+.navlinks{display:flex;gap:26px;font-size:13px;font-weight:700;color:#444}.navlinks a:hover{color:#999}
+.menu{display:none;border:1px solid var(--line);background:white;border-radius:9px;padding:9px 12px}
+.hero{padding:86px 0 70px;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.eyebrow{font-size:11px;font-weight:900;letter-spacing:2.5px;text-transform:uppercase;color:#777;display:flex;align-items:center;gap:10px}.dot{width:8px;height:8px;background:#111;border-radius:50%}
+h1{font-size:clamp(48px,8vw,94px);line-height:.92;letter-spacing:-6px;margin:22px 0 22px;font-weight:950}h1 span{color:#aaa}
+.lead{font-size:17px;line-height:1.7;color:#666;max-width:520px}.actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border:1px solid #111;border-radius:4px;font-size:12px;font-weight:850;letter-spacing:.5px;transition:.2s}.btn.dark{background:#111;color:#fff}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 25px #00000014}
+.hero-art{position:relative;background:#f1f1f1;padding:22px;min-height:390px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero-art:before{content:"";position:absolute;width:300px;height:300px;border:1px solid #ddd;border-radius:50%}.hero-art img{position:relative;width:min(100%,340px);max-height:390px;object-fit:contain;filter:drop-shadow(0 18px 25px #0002)}
+.stamp{position:absolute;right:16px;bottom:16px;background:#111;color:#fff;padding:10px 13px;font-size:10px;font-weight:900;letter-spacing:1.5px}
+.section{padding:76px 0;border-top:1px solid var(--line)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:30px}
+.kicker{font-size:10px;font-weight:900;letter-spacing:2px;color:#888;text-transform:uppercase}.section h2{font-size:clamp(32px,5vw,52px);letter-spacing:-2.5px;margin:8px 0 0}.section-note{color:#777;font-size:13px;max-width:300px;line-height:1.6}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.filter{border:1px solid var(--line);background:white;padding:9px 14px;border-radius:3px;font-size:11px;font-weight:800;cursor:pointer}.filter.active,.filter:hover{background:#111;color:white;border-color:#111}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project{border:1px solid var(--line);background:#fff;overflow:hidden;cursor:pointer;transition:.25s}.project:hover{transform:translateY(-5px);box-shadow:0 18px 40px #00000010}.thumb{height:250px;background:#f1f1f1;display:flex;align-items:center;justify-content:center;overflow:hidden}.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .45s}.project:hover img{transform:scale(1.045)}.project-info{padding:16px}.project-info strong{font-size:14px}.project-info small{display:block;color:#888;font-size:10px;letter-spacing:1px;text-transform:uppercase;margin-top:6px}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}.about h2{font-size:clamp(34px,5vw,54px);letter-spacing:-3px;line-height:1;margin:10px 0}.about p{color:#666;line-height:1.8;font-size:14px;margin-top:0}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.service{padding:20px;border:1px solid var(--line)}.service b{font-size:13px}.service p{font-size:12px;margin:9px 0 0}
+.contact{background:#111;color:white;padding:58px 48px;display:flex;justify-content:space-between;align-items:center;gap:30px}.contact h2{font-size:clamp(32px,5vw,56px);line-height:1;letter-spacing:-3px;margin:10px 0}.contact p{color:#aaa;font-size:13px}.contact .btn{background:white;color:#111;border-color:white;white-space:nowrap}
+footer{padding:24px 0;display:flex;justify-content:space-between;gap:15px;color:#888;font-size:11px}
+.modal{position:fixed;inset:0;background:#000e;z-index:30;display:none;align-items:center;justify-content:center;padding:20px}.modal.show{display:flex}.modal-inner{max-width:900px;width:100%;max-height:90vh;background:#fff;padding:12px;position:relative}.modal img{display:block;width:100%;max-height:78vh;object-fit:contain;background:#eee}.close{position:absolute;right:10px;top:10px;border:0;background:#111;color:white;font-size:20px;width:38px;height:38px;cursor:pointer}
+@media(max-width:760px){.wrap{width:min(100% - 28px,600px)}nav{height:65px}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;padding:20px;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}.navlinks.open{display:flex}.menu{display:block}.hero{padding:52px 0 45px;grid-template-columns:1fr;gap:28px}h1{letter-spacing:-3px}.hero-art{min-height:300px}.hero-art img{max-height:300px}.section{padding:55px 0}.section-head{align-items:start;flex-direction:column}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.thumb{height:155px}.project-info{padding:12px}.project-info strong{font-size:12px}.about{grid-template-columns:1fr;gap:18px}.services{grid-template-columns:1fr}.contact{padding:35px 24px;display:block}.contact .btn{margin-top:15px}footer{flex-direction:column}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}.thumb{height:220px}.lead{font-size:15px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap" style="display:flex;align-items:center;justify-content:space-between;width:100%"><a class="brand" href="#"><span>MD</span> MEGGIE DESIGNS</a><div class="navlinks" id="navlinks"><a href="#work">PORTFOLIO</a><a href="#about">ABOUT</a><a href="#services">SERVICES</a><a href="#contact">CONTACT</a></div><button class="menu" id="menu">MENU</button></div></nav>
+<main>
+<section class="wrap hero">
+<div><div class="eyebrow"><i class="dot"></i> Gaming Graphic Designer</div><h1>DESIGN<br>THAT <span>HITS.</span></h1><p class="lead">I create bold gaming visuals, Minecraft artwork, logos and thumbnails that make your content stand out.</p><div class="actions"><a class="btn dark" href="#work">EXPLORE MY WORK ↘</a><a class="btn" href="https://discord.gg/84cKsantQv" target="_blank" rel="noopener">HIRE ME ON DISCORD ↗</a></div></div>
+<div class="hero-art"><img src="assets/01-meggie-avatar.png" alt="MEGGIE DESIGNS mascot artwork"><div class="stamp">CREATIVE • GAMING • DESIGN</div></div>
+</section>
+<section class="section" id="work"><div class="wrap"><div class="section-head"><div><div class="kicker">Selected creations / 01</div><h2>MY PORTFOLIO.</h2></div><p class="section-note">A collection of gaming graphics, character artwork and creator thumbnails.</p></div>
+<div class="filters"><button class="filter active" data-filter="all">ALL WORK</button><button class="filter" data-filter="art">GAMING ART</button><button class="filter" data-filter="thumbnail">THUMBNAILS</button><button class="filter" data-filter="avatar">AVATARS</button></div>
+<div class="grid">
+<article class="project" data-cat="avatar"><div class="thumb"><img src="assets/01-meggie-avatar.png" alt="Masked mascot avatar"></div><div class="project-info"><strong>Masked Mascot</strong><small>Avatar / Character Art</small></div></article>
+<article class="project" data-cat="avatar"><div class="thumb"><img src="assets/02-minecraft-profile-art.png" alt="Monochrome Minecraft character"></div><div class="project-info"><strong>Minecraft Profile</strong><small>Avatar / Character Art</small></div></article>
+<article class="project" data-cat="art"><div class="thumb"><img src="assets/03-pvp-character-art.png" alt="Minecraft PvP character artwork"></div><div class="project-info"><strong>PvP Character Artwork</strong><small>Gaming Art</small></div></article>
+<article class="project" data-cat="art"><div class="thumb"><img src="assets/04-end-portal-art.png" alt="Minecraft End portal artwork"></div><div class="project-info"><strong>End Portal Scene</strong><small>Minecraft / Gaming Art</small></div></article>
+<article class="project" data-cat="thumbnail"><div class="thumb"><img src="assets/05-minecraft-100-days-thumbnail.png" alt="Minecraft 100 days thumbnail"></div><div class="project-info"><strong>Minecraft 100 Days</strong><small>YouTube Thumbnail</small></div></article>
+<article class="project" data-cat="thumbnail"><div class="thumb"><img src="assets/06-pirate-thumbnail.png" alt="Minecraft pirate adventure thumbnail"></div><div class="project-info"><strong>Pirate Adventure</strong><small>YouTube / Gaming Thumbnail</small></div></article>
+<article class="project" data-cat="art"><div class="thumb"><img src="assets/07-iron-golem-art.png" alt="Minecraft iron golem artwork"></div><div class="project-info"><strong>Iron Golem Scene</strong><small>Minecraft / Gaming Art</small></div></article>
+<article class="project" data-cat="avatar"><div class="thumb"><img src="assets/08-anime-avatar.png" alt="Pink anime character avatar"></div><div class="project-info"><strong>Anime Character</strong><small>Avatar / Profile Art</small></div></article>
+<article class="project" data-cat="thumbnail"><div class="thumb"><img src="assets/09-roblox-horror-thumbnail.png" alt="Roblox horror game thumbnail"></div><div class="project-info"><strong>After 3 AM — Roblox</strong><small>YouTube / Horror Thumbnail</small></div></article>
+</div></div></section>
+<section class="section" id="about"><div class="wrap about"><div><div class="kicker">A little introduction / 02</div><h2>MAKING<br>IDEAS<br>VISIBLE.</h2></div><div><p><strong>MEGGIE DESIGNS</strong> is a gaming-focused creative portfolio built around eye-catching visuals and memorable designs. From Minecraft scenes to creator thumbnails and profile artwork, every project is made to stand out.</p><p>Want a design for your channel, server or gaming community? Send a message on Discord and let's discuss your idea.</p></div></div></section>
+<section class="section" id="services"><div class="wrap"><div class="section-head"><div><div class="kicker">What I create / 03</div><h2>MY SERVICES.</h2></div></div><div class="services"><div class="service"><b>01 / LOGO & AVATAR</b><p>Gaming logos, profile pictures and character-based artwork.</p></div><div class="service"><b>02 / BANNERS & GRAPHICS</b><p>Visuals for gaming communities, servers and social profiles.</p></div><div class="service"><b>03 / THUMBNAILS</b><p>Eye-catching YouTube thumbnails for gaming content.</p></div></div></div></section>
+<section class="wrap" id="contact" style="padding-bottom:55px"><div class="contact"><div><div class="kicker" style="color:#aaa">Have a project in mind?</div><h2>LET'S CREATE<br>SOMETHING COOL.</h2><p>For orders and enquiries, contact me on Discord.</p></div><a class="btn" href="https://discord.gg/84cKsantQv" target="_blank" rel="noopener">CONTACT ON DISCORD ↗</a></div></section>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> MEGGIE DESIGNS</span><span>GAMING GRAPHICS • MADE WITH CREATIVITY</span></footer>
+<div class="modal" id="modal"><div class="modal-inner"><button class="close" id="close" aria-label="Close">×</button><img id="modal-img" src="" alt="Expanded portfolio artwork"></div></div>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('menu').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.project').forEach(card=>card.style.display=(btn.dataset.filter==='all'||card.dataset.cat===btn.dataset.filter)?'':'none')}));
+const modal=document.getElementById('modal'),mi=document.getElementById('modal-img');
+document.querySelectorAll('.project img').forEach(img=>img.addEventListener('click',()=>{mi.src=img.src;modal.classList.add('show')}));
+document.getElementById('close').addEventListener('click',()=>modal.classList.remove('show'));
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('show')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.classList.remove('show')});
+</script>
+</body></html>
